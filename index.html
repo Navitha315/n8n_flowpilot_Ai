@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FlowPilot AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<div class="logo">
+
+<div class="logo-circle">
+<i class="fa-solid fa-brain"></i>
+</div>
+
+<div>
+
+<h1>FlowPilot AI</h1>
+
+<p>Enterprise AI Operations Platform</p>
+
+</div>
+
+</div>
+
+<div class="status-pill">
+
+<i class="fa-solid fa-circle"></i>
+
+AI ACTIVE
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<h2>
+
+Automate Project Intake.
+
+Analyze Requirements.
+
+Route Teams.
+
+</h2>
+
+<p>
+
+AI-powered enterprise project management and workflow automation platform.
+
+</p>
+
+</section>
+
+<div class="glass-card">
+
+<h3>
+
+<i class="fa-solid fa-file-circle-plus"></i>
+
+Submit New Project
+
+</h3>
+
+<form id="projectForm">
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-user"></i>
+
+Client Name
+
+</label>
+
+<input
+type="text"
+id="name"
+placeholder="John Doe"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-envelope"></i>
+
+Email
+
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="john@company.com"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+<i class="fa-solid fa-file-lines"></i>
+
+Project Description
+
+</label>
+
+<textarea
+id="request"
+rows="8"
+placeholder="Describe your project, budget, timeline, requirements..."
+required></textarea>
+
+</div>
+
+<button
+type="submit"
+class="submit-btn">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Analyze Project
+
+</button>
+
+</form>
+
+</div>
+
+<div
+id="loading"
+class="loading-card hidden">
+
+<div class="spinner"></div>
+
+<h3>
+
+FlowPilot AI is Processing...
+
+</h3>
+
+<div class="steps">
+
+<p id="stepText">
+
+Receiving Request...
+
+</p>
+
+</div>
+
+</div>
+
+<div
+id="dashboard"
+class="dashboard hidden">
+
+<h2>
+
+<i class="fa-solid fa-chart-line"></i>
+
+AI Project Intelligence Report
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h4>
+
+Project
+
+</h4>
+
+<p id="projectType">-</p>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Priority
+
+</h4>
+
+<p id="priority">-</p>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Budget
+
+</h4>
+
+<p id="budget">-</p>
+
+</div>
+
+<div class="card">
+
+<h4>
+
+Timeline
+
+</h4>
+
+<p id="timeline">-</p>
+
+</div>
+
+<div class="card full">
+
+<h4>
+
+Departments
+
+</h4>
+
+<ul id="departments"></ul>
+
+</div>
+
+<div class="card full">
+
+<h4>
+
+Technology Stack
+
+</h4>
+
+<ul id="techStack"></ul>
+
+</div>
+
+<div class="card full">
+
+<h4>
+
+Missing Information
+
+</h4>
+
+<ul id="missingInfo"></ul>
+
+</div>
+
+<div class="card full">
+
+<h4>
+
+Internal Summary
+
+</h4>
+
+<p id="summary"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Made with ❤️ using
+
+Gemini
+
++
+
+n8n
+
++
+
+Vercel
+
+</footer>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
